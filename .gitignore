@@ -13,6 +13,10 @@ __pycache__/
 
 # JSON files containing sensitive or runtime data
 *.json
+!*.sample.json
+
+# No json with comments because that is not a standard config file
+*.jsonc
 
 # Docker files (if not needed in the repository)
 .dockerignore
@@ -24,3 +28,23 @@ Thumbs.db
 # IDE-specific files
 .vscode/
 .idea/
+
+# No environements
+.env
+.venv
+.lenv
+.menv
+.wenv
+env
+venv
+lenv
+menv
+wenv
+
+# no build artifacts
+dist/
+build/
+*.spec
+
+# No file logs to be sent
+logs/
